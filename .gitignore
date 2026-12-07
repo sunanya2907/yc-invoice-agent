@@ -1,3 +1,4 @@
 .env
+backend/.env
 __pycache__/
 backend/credentials.json

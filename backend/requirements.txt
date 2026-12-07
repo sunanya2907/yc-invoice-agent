@@ -7,3 +7,4 @@ pydantic
 gspread
 python-dotenv
 gunicorn
+supabase
